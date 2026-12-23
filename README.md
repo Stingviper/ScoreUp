@@ -58,6 +58,28 @@ The goal is to make credit management easier through a simple and interactive da
          MongoDB Atlas
 ```
 
+## 📸 Application Screenshots
+
+### 1. Dashboard
+Overview of the user's credit score, financial health and progress.
+
+![Dashboard](./screenshots/Dashboard.png)
+
+### 2. Action Plan
+Personalized recommendations to help users improve their credit score.
+
+![Action Plan](./screenshots/Action-plan.png)
+
+### 3. Payment Tracker
+Track payment history and monitor financial payment commitments.
+
+![Payment Tracker](./screenshots/Payment-tracker.png)
+
+### 4. Score Insights
+Understand the factors affecting the user's credit score.
+
+![Score Insights](./screenshots/Score-insights.png)
+
 ## Getting Started
 
 Follow these steps to run ScoreUp locally.
