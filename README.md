@@ -63,22 +63,22 @@ The goal is to make credit management easier through a simple and interactive da
 ### 1. Dashboard
 Overview of the user's credit score, financial health and progress.
 
-![Dashboard](./screenshots/Dashboard.png)
+![Dashboard](./screenshots/Screenshot/Dashboard.png)
 
 ### 2. Action Plan
 Personalized recommendations to help users improve their credit score.
 
-![Action Plan](./screenshots/Action-plan.png)
+![Action Plan](./screenshots/Screenshot/Action-plan.png)
 
 ### 3. Payment Tracker
 Track payment history and monitor financial payment commitments.
 
-![Payment Tracker](./screenshots/Payment-tracker.png)
+![Payment Tracker](./screenshots/Screenshot/Payment-tracker.png)
 
 ### 4. Score Insights
 Understand the factors affecting the user's credit score.
 
-![Score Insights](./screenshots/Score-insights.png)
+![Score Insights](./screenshots/Screenshot/Score-insights.png)
 
 ## Getting Started
 
