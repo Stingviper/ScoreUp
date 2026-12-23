@@ -12,12 +12,8 @@ const paymentRoutes = require("./routes/paymentRoutes");
 
 const app = express();
 
-app.use(
-  cors({
-    origin: "https://score-c3mlkd4eu-om-b5e4.vercel.app",
-    credentials: true,
-  })
-);
+// Temporarily allow requests from all origins for troubleshooting
+app.use(cors());
 
 app.use(express.json());
 
