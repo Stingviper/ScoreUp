@@ -1,8 +1,9 @@
+
 # ScoreUp – Credit Score Improvement Platform
 
 **A personal finance web application that helps users understand their credit health, track repayments, and build better credit habits.**
 
-🌐 **Live Demo:** [ScoreUp](([https://score-up-dun.vercel.app/)])
+🌐 **Live Demo:** [ScoreUp](https://score-up-dun.vercel.app/)
 
 ## About the Project
 
@@ -44,7 +45,7 @@ The goal is to make credit management easier through a simple and interactive da
               |
               v
       React + Vite Frontend
-          (Vercel)
+           (Vercel)
               |
           Axios API
               |
@@ -61,21 +62,25 @@ The goal is to make credit management easier through a simple and interactive da
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
+
 Overview of the user's credit score, financial health and progress.
 
 ![Dashboard](./screenshots/Screenshot/Dashboard.png)
 
 ### 2. Action Plan
+
 Personalized recommendations to help users improve their credit score.
 
 ![Action Plan](./screenshots/Screenshot/Action-plan.png)
 
 ### 3. Payment Tracker
+
 Track payment history and monitor financial payment commitments.
 
 ![Payment Tracker](./screenshots/Screenshot/Payment-tracker.png)
 
 ### 4. Score Insights
+
 Understand the factors affecting the user's credit score.
 
 ![Score Insights](./screenshots/Screenshot/Score-insights.png)
@@ -152,7 +157,7 @@ ScoreUp is deployed using:
 
 Visit the live application:
 
-https://score-c3mlkd4eu-om-b5e4.vercel.app/
+[https://score-up-dun.vercel.app/](https://score-up-dun.vercel.app/)
 
 ## Important Notes & Limitations
 
