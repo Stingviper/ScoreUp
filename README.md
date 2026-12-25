@@ -2,7 +2,7 @@
 
 **A personal finance web application that helps users understand their credit health, track repayments, and build better credit habits.**
 
-🌐 **Live Demo:** [ScoreUp]((https://score-up-dun.vercel.app/))
+🌐 **Live Demo:** [ScoreUp](([https://score-up-dun.vercel.app/)])
 
 ## About the Project
 
